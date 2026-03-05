@@ -1,0 +1,8 @@
+<?xml version="1.0" ?>
+<retail>
+	<item>coke</item>
+	<price>75.0</price>
+	<quantity>1.0</quantity>
+	<size>2.0</size>
+	<stock>67.0</stock>
+</retail>

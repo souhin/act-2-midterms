@@ -1,0 +1,8 @@
+<?xml version="1.0" ?>
+<banking>
+	<bank>bdo</bank>
+	<id>12345678</id>
+	<loans>2128</loans>
+	<name>tristan</name>
+	<savings>67006</savings>
+</banking>
